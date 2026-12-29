@@ -16,8 +16,8 @@
     addEventListener('hashchange',openStory);
   </script>
   <link rel="preload" href="library.jpg" as="image">
-  <link rel="stylesheet" href="style.css?v=5">
-  <script src="script.js?v=5" defer></script>
+  <link rel="stylesheet" href="style.css?v=7">
+  <script src="script.js?v=7" defer></script>
 </head>
 <body>
   <a href="#about" class="skip">Skip to profile</a>
@@ -64,11 +64,24 @@
         <img src="studio.jpg" width="960" height="1440" alt="Qianxu Chen wearing a pale yellow dress." loading="lazy">
       </button>
       <div class="profile-text">
-        <h2 class="eyebrow" id="about-title">About me</h2>
-        <p class="opening">I’m <em>Qianxu,</em> a recruiter with a background in healthcare management.</p>
-        <p>At My Job Tank USA, I talk with candidates about what a job involves, help them prepare for interviews and keep hiring teams informed throughout the search.</p>
-        <p>I studied human resource management in Suzhou and earned my master’s at Johns Hopkins in Baltimore. Along the way, I recruited for pharmaceutical roles in China and helped find senior leaders for healthcare and biotech companies.</p>
-        <a class="line-link" href="https://www.linkedin.com/in/qianxu-chen-219796380/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a>
+        <div class="profile-heading">
+          <h2 class="eyebrow" id="about-title" aria-live="polite"><span lang="en">About Me</span><span lang="zh-Hans" hidden>关于我</span></h2>
+          <div class="profile-languages" role="group" aria-label="About Me language · 简介语言" hidden>
+            <button type="button" lang="en" aria-pressed="true" aria-controls="about-en">English</button>
+            <button type="button" lang="zh-Hans" aria-pressed="false" aria-controls="about-zh">中文</button>
+          </div>
+        </div>
+        <div id="about-en" class="profile-copy" lang="en">
+          <p><span class="opening">I’m <em>Qianxu Chen,</em> a recruiter with a background in healthcare management.</span> I chose to study human resource management because of a Chinese saying I’ve always liked: “There are many horses that can run a thousand miles, but few people who can recognize them.” I was drawn to the idea that spotting someone’s strengths and helping them find the right role can make a difference in their career.</p>
+          <p>At Xi’an Jiaotong-Liverpool University, I started the first student club for my major, organized events, and mentored students in the years below me. One of my favorite memories is coaching a group of younger students on a project for a course I’d taken before. Their team earned the highest grade on the assignment, just as mine had. It was especially rewarding to see them take what we’d discussed and make the project their own.</p>
+          <p>My work in executive search and as an HR Specialist has given me a foundation in recruiting. Over the next few years, I want to get better at understanding what hiring teams need, recognizing candidates’ strengths, and helping both sides figure out whether a role is a good fit. I’m also curious about what happens after someone accepts an offer. I’d love to gain experience in onboarding and HR operations and learn how HR can help people get off to a good start in a new role.</p>
+        </div>
+        <div id="about-zh" class="profile-copy" lang="zh-Hans" hidden>
+          <p><span class="opening">我是<em>陈芊旭</em>，目前从事招聘，也有医疗管理的学习背景。</span>我当初选择人力资源管理专业，是因为一句我很喜欢的话：“千里马常有，而伯乐不常有。”我喜欢发现一个人擅长什么，也喜欢思考什么样的岗位能让这些长处发挥出来。能帮一个人找到适合自己的机会，是我选择这份职业的初衷。</p>
+          <p>在西交利物浦大学读本科时，我创办了我们专业的第一个学生社团，组织过活动，也辅导过学弟学妹。最让我开心的一件事，是我辅导过的一组学妹，在我曾经修过的同一门专业课上，和当年的我们一样，拿到了小组作业的最高分。看到她们把一起讨论过的思路变成自己的成果，我也发现，原来自己走过的路，可以给后来的人一点帮助。</p>
+          <p>从做猎头到担任 HR Specialist，我的工作主要围绕招聘展开。接下来的几年，我想继续把招聘做深，更准确地理解用人团队的需求，识别候选人的优势，也帮助双方判断彼此是否合适。我也很好奇，一个人接受 offer 之后，会怎样适应新的岗位和团队。未来有机会的话，我希望接触员工入职和人力资源运营，了解 HR 怎样帮助新同事顺利开展工作。</p>
+        </div>
+        <a class="line-link" href="https://www.linkedin.com/in/qianxu-chen-219796380/" target="_blank" rel="noopener noreferrer"><span lang="en">Connect on LinkedIn</span><span lang="zh-Hans" hidden>在 LinkedIn 上联系我</span></a>
       </div>
     </section>
     <section class="work" id="experience" aria-labelledby="work-title">

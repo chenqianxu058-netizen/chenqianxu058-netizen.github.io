@@ -89,11 +89,29 @@ nav a[aria-current]:after,.line-link:after{transform:scaleX(1)}
 .photo img{transition:transform .65s cubic-bezier(.25,.7,.25,1)}
 .studio{aspect-ratio:4/5}
 .studio img{object-position:50% 22%}
-.profile-text{max-width:650px}
-.opening{font:400 clamp(2.35rem,3.7vw,4.1rem)/1.1 var(--serif);letter-spacing:-.039em;margin:28px 0}
+.profile-text{max-width:650px;min-width:0}
+.profile-heading{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:4px 12px}
+.profile-languages:not([hidden]){display:flex;align-items:center;font-size:.875rem;color:var(--sub)}
+.profile-languages:before{content:"";order:1;height:.95em;width:1px;background:var(--rule);margin:0 .4em}
+.profile-languages button{min-height:44px;min-width:44px;padding:0 .4em}
+.profile-languages button:last-child{order:2}
+.profile-languages button:hover,.profile-languages button[aria-pressed="true"]{color:var(--bronze)}
+.profile-languages button[aria-pressed="true"]{text-decoration:underline;text-underline-offset:.43em;text-decoration-thickness:1px}
+.profile-languages button:focus-visible{outline-offset:1px}
+.opening{display:block;color:var(--ink);font:400 clamp(2.35rem,3.7vw,4.1rem)/1.1 var(--serif);letter-spacing:-.039em;margin:18px 0 28px;text-wrap:balance}
 .opening em{color:var(--bronze)}
-.profile-text>p:not(.opening),.life-copy>p:not(.subtitle),.role-copy p,.campuses p{font-size:clamp(1rem,1.2vw,1.1875rem);color:var(--sub);line-height:1.65;text-wrap:pretty}
-.profile-text>p+p{margin-top:1em}
+.profile-copy p,.life-copy>p:not(.subtitle),.role-copy p,.campuses p{font-size:clamp(1rem,1.2vw,1.1875rem);color:var(--sub);line-height:1.65;text-wrap:pretty}
+.profile-copy p+p{margin-top:1.15em}
+.profile-copy:lang(zh) p{line-height:1.95;line-break:strict}
+.opening:lang(zh){font:400 clamp(1.7rem,2.65vw,2.9rem)/1.5 "Songti SC","STSong","Noto Serif CJK SC",serif;letter-spacing:0}
+.opening:lang(zh) em{font-style:normal}
+@media(min-width:761px){
+  .profile .studio{position:sticky;top:max(96px,calc(50vh - 18vw));align-self:start}
+}
+@media(max-width:375px){
+  .profile-heading .eyebrow{gap:.65rem;letter-spacing:.12em}
+  .profile-heading .eyebrow:before{width:1.5rem}
+}
 .line-link{display:inline-block;margin-top:1.65rem}
 .heading{font:400 clamp(3.75rem,6.25vw,7rem)/1 var(--display);letter-spacing:-.052em}
 .heading em{font-family:var(--serif)}

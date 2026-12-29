@@ -43,6 +43,18 @@
   window.addEventListener('pageshow',update);
   update();
   one('#year').textContent = new Date().getFullYear();
+  const languages = one('.profile-languages');
+  if (languages) {
+    const buttons = many('button', languages);
+    const translations = many('#about-title [lang], .profile-copy, #about .line-link [lang]');
+    for (const button of buttons) {
+      button.addEventListener('click', () => {
+        for (const item of translations) item.hidden = item.lang !== button.lang;
+        for (const choice of buttons) choice.setAttribute('aria-pressed', String(choice === button));
+      });
+    }
+    languages.hidden = false;
+  }
   const slides = many('.still');
   let current = 0;
   function changeCover(step) {
