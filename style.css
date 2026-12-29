@@ -168,12 +168,8 @@ footer em{color:var(--gold)}
 .festival .photo{aspect-ratio:1599/2396}
 .awards{margin-top:clamp(1.5rem,2.75vw,3rem)}
 .awards .photo{aspect-ratio:1919/1080}
-.paca{grid-template-columns:1fr 1fr}
-.pair{display:grid;grid-template-columns:1fr .83fr;align-items:start;gap:clamp(9px,1vw,20px)}
-.wide,.inset{aspect-ratio:2/3}
-.wide img{object-position:50% 70%}
-.inset{align-self:end;margin-top:39%}
-.inset img{object-position:center 20%}
+.paca{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr)}
+.paca .conversation{aspect-ratio:2048/1365}
 .soundcheck{display:grid;align-items:center;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:8%;border-top:1px solid #fffbf23b;padding:var(--breath) 5% 0}
 .playbill{grid-area:1/1;width:85%;max-width:200px;aspect-ratio:683/1707;justify-self:center;transform:rotate(-4deg);box-shadow:3px 14px 20px #0a151158}
 .playbill:hover img{transform:none}

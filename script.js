@@ -102,15 +102,14 @@
       ['film-awards','Time to Dance · Awards ceremony · March 11, 2023','Film Society members and festival participants on stage for a group photo.'],
       ['film-soundcheck','盛放 · The night we met · April 16, 2023','The pink and yellow program for the Film Society stage show at FB155.']
     ]},
-    {title:"PACA · Portraits",photos:[
-      ["design-maple", "Pale blue under the maples", "Qianxu in a pale blue qipao beneath sunlit maple branches."],
-      ["design-blue", "A floral brooch", "A close portrait with a blue floral brooch at the collar."]
+    {title:"PACA",photos:[
+      ["paca", "In conversation · Baltimore", "Qianxu laughing in conversation outdoors, holding a Johns Hopkins Carey Business School folder."]
     ]},
     {title:"Modern Chinese design · 新中式",photos:[
+      ["design-maple", "Pale blue under the maples", "Qianxu in a pale blue qipao beneath sunlit maple branches."],
+      ["design-blue", "A floral brooch", "A close portrait with a blue floral brooch at the collar."],
       ["design-crane", "A crane in gold", "Qianxu in a red qipao with a gold crane beside the water."],
       ["design-spring", "A landscape in thread", "Qianxu beneath cherry blossoms in a qipao embroidered with a landscape."],
-      ["design-bouquet", "Pearls and yellow roses", "Qianxu holding yellow roses in an ivory qipao with pearl buttons."],
-      ["design-together", "Peach and pale yellow", "Two friends in peach and pale yellow qipao."],
       ["design-ink", "Ink flowers", "A grey floral dress with a bow on one shoulder, worn outdoors between rows of white chairs."],
       ["design-hydrangea", "Watercolor blues", "A pale pink qipao with blue flowers beside a piano."],
       ["design-pink", "Pink blossoms", "A pale pink qipao with dimensional flowers by the collar."],
