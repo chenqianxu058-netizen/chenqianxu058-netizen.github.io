@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#221b15">
   <meta name="description" content="Qianxu Chen (陈芊旭) works in talent acquisition. Explore her work in recruitment and healthcare executive search, her education in Suzhou and Baltimore, and her community work.">
-  <title translate="no">Qianxu Chen 陈芊旭 · Talent Acquisition &amp; Healthcare</title>
+  <title translate="no" data-zh="陈芊旭 · 人才招聘与医疗管理">Qianxu Chen 陈芊旭 · Talent Acquisition &amp; Healthcare</title>
   <script>
     function openStory() {
     if (/^#(?:beyond|hrm-core|management-conference|paca|film-society|soundcheck|design)$/.test(location.hash)) {
@@ -16,60 +16,60 @@
     addEventListener('hashchange',openStory);
   </script>
   <link rel="preload" href="library.jpg" as="image">
-  <link rel="stylesheet" href="style.css?v=7">
-  <script src="script.js?v=7" defer></script>
+  <link rel="stylesheet" href="style.css?v=8">
+  <script src="script.js?v=8" defer></script>
 </head>
 <body>
   <a href="#about" class="skip">Skip to profile</a>
   <header id="masthead">
     <div class="header-in">
-      <a class="mark" aria-label="Qianxu Chen, home" href="#home">Q<span>C</span></a>
-      <nav id="navigation" aria-label="Sections">
-        <a href="#about">About</a>
-        <a href="#experience">Experience</a>
-        <a href="#education">Education</a>
-        <a class="beyond-link" href="beyond.html">Beyond work</a>
+      <a class="mark" aria-label="Qianxu Chen, home" data-zh-label="陈芊旭，返回首页" href="#home">Q<span>C</span></a>
+      <nav id="navigation" aria-label="Sections" data-zh-label="网站导航">
+        <a href="#about" data-zh="关于我">About</a>
+        <a href="#experience" data-zh="工作经历">Experience</a>
+        <a href="#education" data-zh="教育背景">Education</a>
+        <a class="beyond-link" href="beyond.html" data-zh="工作之外">Beyond work</a>
       </nav>
       <div class="header-links">
-        <a class="cv" href="Qianxu-Chen-CV.pdf?v=6" target="_blank" rel="noopener noreferrer" title="Open CV (PDF in a new tab)">CV<svg width="15" height="15" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 14L14 4M4.5 4H14v9.5"/></svg></a>
-        <a class="network" href="https://www.linkedin.com/in/qianxu-chen-219796380/" target="_blank" rel="noopener noreferrer"><span class="in" aria-hidden="true">in</span>LinkedIn</a>
+        <button type="button" id="language-switch" lang="zh-Hans" title="切换到中文" hidden>
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/></svg>
+          <span>中文</span>
+        </button>
+        <a class="cv" href="Qianxu-Chen-CV.pdf?v=6" target="_blank" rel="noopener noreferrer" title="Open CV (PDF in a new tab)" data-zh-title="在新标签页打开简历（PDF）"><span data-zh="简历">CV</span><svg width="15" height="15" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 14L14 4M4.5 4H14v9.5"/></svg></a>
+        <a class="network" aria-label="LinkedIn" href="https://www.linkedin.com/in/qianxu-chen-219796380/" target="_blank" rel="noopener noreferrer"><span class="in" aria-hidden="true">in</span><span class="network-name">LinkedIn</span></a>
       </div>
       <button class="mobile-menu" type="button" aria-expanded="false" aria-label="Open menu" aria-controls="navigation"><i></i><i></i></button>
     </div>
   </header>
   <main>
-    <section id="home" class="cover" aria-labelledby="name" aria-roledescription="carousel">
+    <section id="home" class="cover" aria-labelledby="name" aria-roledescription="carousel" data-zh-role="轮播图">
       <div class="film">
-        <div class="still is-shown library"><img src="library.jpg" width="1280" height="1920" alt="Qianxu holding a book beside the library shelves." fetchpriority="high"></div>
-        <div class="still lawn" aria-hidden="true"><img src="lawn.jpg" width="1280" height="1920" alt="Qianxu on a lawn beneath the trees." fetchpriority="low"></div>
-        <div class="still bamboo" aria-hidden="true"><img src="bamboo.jpg" width="1280" height="1920" alt="A portrait of Qianxu in a pale blue qipao among bamboo." fetchpriority="low"></div>
+        <div class="still is-shown library"><img src="library.jpg" width="1280" height="1920" alt="Qianxu holding a book beside the library shelves." fetchpriority="high" data-zh-alt="芊旭身穿玫瑰色连衣裙，手捧一本书站在图书馆里。"></div>
+        <div class="still lawn" aria-hidden="true"><img src="lawn.jpg" width="1280" height="1920" alt="Qianxu on a lawn beneath the trees." fetchpriority="low" data-zh-alt="芊旭坐在木椅上，阳光从头顶的枝叶间洒下。"></div>
+        <div class="still bamboo" aria-hidden="true"><img src="bamboo.jpg" width="1280" height="1920" alt="A portrait of Qianxu in a pale blue qipao among bamboo." fetchpriority="low" data-zh-alt="芊旭身穿浅蓝色旗袍，站在竹林中。"></div>
       </div>
       <div class="cover-copy">
-        <p class="eyebrow">Talent acquisition &amp; healthcare</p>
-        <h1 id="name" translate="no">Qianxu<br><em>Chen</em><span class="han" lang="zh-Hans">陈芊旭</span></h1>
-        <p class="intro">I help teams find the right people and guide candidates through the hiring process.</p>
+        <p class="eyebrow" data-zh="人才招聘与医疗管理">Talent acquisition &amp; healthcare</p>
+        <h1 id="name" translate="no"><span class="name-en">Qianxu<br><em>Chen</em><span class="han" lang="zh-Hans">陈芊旭</span></span><span class="name-zh">陈芊旭<span lang="en">Qianxu Chen</span></span></h1>
+        <p class="intro" data-zh="我帮助团队找到合适的人选，也陪候选人走过招聘的每一步。">I help teams find the right people and guide candidates through the hiring process.</p>
       </div>
       <div class="cover-foot">
-        <a class="scroll" href="#about"><i class="down" aria-hidden="true"></i><span>Scroll to explore</span></a>
+        <a class="scroll" href="#about"><i class="down" aria-hidden="true"></i><span data-zh="向下浏览">Scroll to explore</span></a>
         <div class="playback">
           <span class="counter" aria-hidden="true"><b id="page">01</b><span class="track"><i></i></span>03</span>
-          <button type="button" class="round prev" aria-label="Previous cover photo"></button>
-          <button type="button" class="round next" aria-label="Next cover photo"></button>
+          <button type="button" class="round prev" aria-label="Previous cover photo" data-zh-label="上一张封面照"></button>
+          <button type="button" class="round next" aria-label="Next cover photo" data-zh-label="下一张封面照"></button>
         </div>
         <span class="sr-only" role="status" id="cover-status"></span>
       </div>
     </section>
     <section class="profile wrap" id="about" aria-labelledby="about-title">
-      <button type="button" class="print photo studio" data-photo="studio" aria-label="View studio portrait">
-        <img src="studio.jpg" width="960" height="1440" alt="Qianxu Chen wearing a pale yellow dress." loading="lazy">
+      <button type="button" class="print photo studio" data-photo="studio" aria-label="View studio portrait" data-zh-label="查看个人写真">
+        <img src="studio.jpg" width="960" height="1440" alt="Qianxu Chen wearing a pale yellow dress." loading="lazy" data-zh-alt="芊旭身穿浅黄色连衣裙拍摄的影棚肖像。">
       </button>
       <div class="profile-text">
         <div class="profile-heading">
           <h2 class="eyebrow" id="about-title" aria-live="polite"><span lang="en">About Me</span><span lang="zh-Hans" hidden>关于我</span></h2>
-          <div class="profile-languages" role="group" aria-label="About Me language · 简介语言" hidden>
-            <button type="button" lang="en" aria-pressed="true" aria-controls="about-en">English</button>
-            <button type="button" lang="zh-Hans" aria-pressed="false" aria-controls="about-zh">中文</button>
-          </div>
         </div>
         <div id="about-en" class="profile-copy" lang="en">
           <p><span class="opening">I’m <em>Qianxu Chen,</em> a recruiter with a background in healthcare management.</span> I chose to study human resource management because of a Chinese saying I’ve always liked: “There are many horses that can run a thousand miles, but few people who can recognize them.” I was drawn to the idea that spotting someone’s strengths and helping them find the right role can make a difference in their career.</p>
@@ -86,53 +86,53 @@
     </section>
     <section class="work" id="experience" aria-labelledby="work-title">
       <div class="wrap work-in">
-        <h2 class="heading" id="work-title">Experience</h2>
+        <h2 class="heading" id="work-title" data-zh="工作经历">Experience</h2>
         <div class="roles">
           <details open>
-            <summary><span class="when">Aug 2026 – Present</span><span class="job">My Job Tank USA<span>Human Resource Specialist</span></span></summary>
-            <div class="role-copy"><p>I manage recruitment for 10+ openings, from the first conversation to interview preparation. I share candidate feedback and coordinate next steps with project managers and clients.</p><span>New York, NY</span></div>
+            <summary><span class="when" data-zh="2026 年 8 月至今">Aug 2026 – Present</span><span class="job">My Job Tank USA<span data-zh="人力资源专员">Human Resource Specialist</span></span></summary>
+            <div class="role-copy"><p data-zh="我负责十多个岗位的招聘，从初次沟通到面试准备，一路跟进候选人的进展。我也会把候选人的反馈带给项目经理和客户，一起商量下一步的安排。">I manage recruitment for 10+ openings, from the first conversation to interview preparation. I share candidate feedback and coordinate next steps with project managers and clients.</p><span data-zh="美国纽约">New York, NY</span></div>
           </details>
           <details>
-            <summary><span class="when">Mar – May 2026</span><span class="job">IntelliPro Group<span>Healthcare Executive Search &amp; Talent Acquisition Intern</span></span></summary>
-            <div class="role-copy"><p>I identified and screened candidates for 15+ healthcare and biopharmaceutical searches, including executive roles in drug discovery, manufacturing and operations.</p><span>United States · Remote</span></div>
+            <summary><span class="when" data-zh="2026 年 3 至 5 月">Mar – May 2026</span><span class="job">IntelliPro Group<span data-zh="医疗健康行业猎头与招聘实习生">Healthcare Executive Search &amp; Talent Acquisition Intern</span></span></summary>
+            <div class="role-copy"><p data-zh="我参与了医疗健康和生物制药领域的 15 个以上招聘项目，为药物研发、生产和运营等领域的高管岗位寻找并筛选候选人。">I identified and screened candidates for 15+ healthcare and biopharmaceutical searches, including executive roles in drug discovery, manufacturing and operations.</p><span data-zh="美国 · 远程">United States · Remote</span></div>
           </details>
           <details>
-            <summary><span class="when">Apr – Jul 2025</span><span class="job">Colorful Life<span>New Media Operations Intern</span></span></summary>
-            <div class="role-copy"><p>I used consumer research to revise 15+ product descriptions. I also analyzed how people shared WeChat posts and co-wrote a report on the results.</p><span>Shenzhen, China</span></div>
+            <summary><span class="when" data-zh="2025 年 4 至 7 月">Apr – Jul 2025</span><span class="job">Colorful Life<span data-zh="新媒体运营实习生">New Media Operations Intern</span></span></summary>
+            <div class="role-copy"><p data-zh="我根据消费者调研结果修改了 15 份以上的产品文案，还分析了微信文章的转发情况，并与同事共同撰写了分析报告。">I used consumer research to revise 15+ product descriptions. I also analyzed how people shared WeChat posts and co-wrote a report on the results.</p><span data-zh="中国深圳">Shenzhen, China</span></div>
           </details>
           <details>
-            <summary><span class="when">Jun – Aug 2024</span><span class="job">IntelliPro Group<span>Talent Acquisition &amp; HR Operations Intern</span></span></summary>
-            <div class="role-copy"><p>I managed recruitment for 30+ pharmaceutical positions. I screened at least 60 candidates a day and coordinated 10 or more interviews each week.</p><span>Suzhou, China</span></div>
+            <summary><span class="when" data-zh="2024 年 6 至 8 月">Jun – Aug 2024</span><span class="job">IntelliPro Group<span data-zh="招聘与人力资源运营实习生">Talent Acquisition &amp; HR Operations Intern</span></span></summary>
+            <div class="role-copy"><p data-zh="我负责 30 多个医药行业岗位的招聘，每天筛选至少 60 名候选人，每周协调 10 场以上的面试。">I managed recruitment for 30+ pharmaceutical positions. I screened at least 60 candidates a day and coordinated 10 or more interviews each week.</p><span data-zh="中国苏州">Suzhou, China</span></div>
           </details>
           <details>
-            <summary><span class="when">Jul – Aug 2022</span><span class="job">Fudan University<span>Strategic Consulting Intern · School of Management</span></span></summary>
-            <div class="role-copy"><p>I analyzed financial records and board meeting minutes for an organizational strategy report and co-wrote a white paper on enterprise mediation.</p><span>Shanghai, China</span></div>
+            <summary><span class="when" data-zh="2022 年 7 至 8 月">Jul – Aug 2022</span><span class="job"><span class="employer" data-zh="复旦大学">Fudan University</span><span data-zh="管理学院 · 战略咨询实习生">Strategic Consulting Intern · School of Management</span></span></summary>
+            <div class="role-copy"><p data-zh="我分析财务资料和董事会会议纪要，为组织战略报告提供依据，并参与撰写了企业调解白皮书。">I analyzed financial records and board meeting minutes for an organizational strategy report and co-wrote a white paper on enterprise mediation.</p><span data-zh="中国上海">Shanghai, China</span></div>
           </details>
         </div>
       </div>
     </section>
     <section class="wrap education" id="education" aria-labelledby="ed-title">
-      <h2 class="heading" id="ed-title">Education</h2>
+      <h2 class="heading" id="ed-title" data-zh="教育背景">Education</h2>
       <div class="campuses">
         <article>
-          <button type="button" class="photo campus hopkins" data-photo="hopkins" aria-label="See all four Johns Hopkins graduation photos">
-            <img src="hopkins.jpg" width="1280" height="1920" loading="lazy" alt="Qianxu in her cap and gown on the Johns Hopkins University sign.">
-            <span class="album"><i aria-hidden="true"></i>4 photos</span>
+          <button type="button" class="photo campus hopkins" data-photo="hopkins" aria-label="See all four Johns Hopkins graduation photos" data-zh-label="查看约翰斯·霍普金斯大学的 4 张毕业照">
+            <img src="hopkins.jpg" width="1280" height="1920" loading="lazy" alt="Qianxu in her cap and gown on the Johns Hopkins University sign." data-zh-alt="芊旭身穿学位服，坐在约翰斯·霍普金斯大学的校名标牌上。">
+            <span class="album"><i aria-hidden="true"></i><span data-zh="4 张照片">4 photos</span></span>
           </button>
-          <div class="meta"><span>Baltimore, MD</span><span>2025 – 2026</span></div>
-          <h3>Johns Hopkins University</h3>
-          <p>Carey Business School</p>
-          <p>MS in Health Care Management</p>
+          <div class="meta"><span data-zh="美国巴尔的摩">Baltimore, MD</span><span>2025 – 2026</span></div>
+          <h3 data-zh="约翰斯·霍普金斯大学">Johns Hopkins University</h3>
+          <p data-zh="凯瑞商学院">Carey Business School</p>
+          <p data-zh="医疗管理理学硕士">MS in Health Care Management</p>
         </article>
         <article>
-          <button type="button" class="photo campus suzhou" data-photo="suzhou" aria-label="See both Xi’an Jiaotong-Liverpool graduation photos">
-            <img src="suzhou.jpg" width="1286" height="960" loading="lazy" alt="Qianxu in a lavender dress at International Business School Suzhou.">
-            <span class="album"><i aria-hidden="true"></i>2 photos</span>
+          <button type="button" class="photo campus suzhou" data-photo="suzhou" aria-label="See both Xi’an Jiaotong-Liverpool graduation photos" data-zh-label="查看西交利物浦大学的 2 张毕业照">
+            <img src="suzhou.jpg" width="1286" height="960" loading="lazy" alt="Qianxu in a lavender dress at International Business School Suzhou." data-zh-alt="芊旭站在西浦国际商学院的标牌前。">
+            <span class="album"><i aria-hidden="true"></i><span data-zh="2 张照片">2 photos</span></span>
           </button>
-          <div class="meta"><span>Suzhou, China</span><span>2021 – 2025</span></div>
-          <h3>Xi’an Jiaotong-Liverpool University</h3>
-          <p>International Business School Suzhou</p>
-          <p>Bachelor’s in Human Resource Management</p>
+          <div class="meta"><span data-zh="中国苏州">Suzhou, China</span><span>2021 – 2025</span></div>
+          <h3 data-zh="西交利物浦大学">Xi’an Jiaotong-Liverpool University</h3>
+          <p data-zh="西浦国际商学院">International Business School Suzhou</p>
+          <p data-zh="人力资源管理学士">Bachelor’s in Human Resource Management</p>
         </article>
       </div>
     </section>
@@ -141,21 +141,21 @@
     <div class="wrap">
       <div class="signoff">
         <div class="contact-info">
-          <h2 class="heading">Let’s <em>connect.</em></h2>
+          <h2 class="heading"><span data-zh="联系">Let’s </span><em data-zh="我">connect.</em></h2>
           <address class="direct">
             <a href="mailto:qchen89@alumni.jh.edu">qchen89@alumni.jh.edu</a>
             <a href="tel:+14434533978">+1 (443) 453-3978</a>
           </address>
         </div>
-        <a class="network" href="https://www.linkedin.com/in/qianxu-chen-219796380/" target="_blank" rel="noopener noreferrer"><span class="in" aria-hidden="true">in</span>Message me on LinkedIn</a>
+        <a class="network" href="https://www.linkedin.com/in/qianxu-chen-219796380/" target="_blank" rel="noopener noreferrer"><span class="in" aria-hidden="true">in</span><span data-zh="在 LinkedIn 上给我留言">Message me on LinkedIn</span></a>
       </div>
-      <div class="end"><span>© <span id="year">2026</span> Qianxu Chen</span><a href="#home">Back to top</a></div>
+      <div class="end"><span>© <span id="year">2026</span> <span data-zh="陈芊旭">Qianxu Chen</span></span><a href="#home" data-zh="回到顶部">Back to top</a></div>
     </div>
   </footer>
   <dialog id="viewer" aria-labelledby="album-title">
-    <div class="viewer-top"><h2 id="album-title">Portraits</h2><button class="close" type="button" aria-label="Close photos" autofocus></button></div>
+    <div class="viewer-top"><h2 id="album-title">Portraits</h2><button class="close" type="button" aria-label="Close photos" data-zh-label="关闭相册" autofocus></button></div>
     <figure><div id="photo-stage"><img id="full" alt=""></div><figcaption aria-live="polite"></figcaption></figure>
-    <div class="viewer-nav"><button type="button" class="round prev" aria-label="Previous photo"></button><span id="position"></span><button type="button" class="round next" aria-label="Next photo"></button></div>
+    <div class="viewer-nav"><button type="button" class="round prev" aria-label="Previous photo" data-zh-label="上一张照片"></button><span id="position"></span><button type="button" class="round next" aria-label="Next photo" data-zh-label="下一张照片"></button></div>
   </dialog>
 </body>
 </html>

@@ -34,11 +34,16 @@ nav a[aria-current]:after,.line-link:after{transform:scaleX(1)}
 .solid .in,.menu .in{background:var(--ink);color:var(--cream)}
 .mobile-menu{display:none}
 .header-links{justify-self:end;display:flex;align-items:center;gap:clamp(12px,1.65vw,30px)}
+#language-switch:not([hidden]){display:inline-flex;align-items:center;justify-content:center;gap:7px;min-width:94px;min-height:42px;padding:0 11px;font:500 .9rem/1.3 "Helvetica Neue",Arial,sans-serif;border:1px solid #ffffff80;border-radius:50px;transition:background .2s,color .2s}
+.solid #language-switch,.menu #language-switch{border-color:#345f695e;color:var(--deep-blue)}
+@media(hover:hover){
+  #language-switch:hover{background:var(--tianqing);color:#18353a;border-color:transparent}
+}
 .cv{display:inline-flex;align-items:center;gap:.32em;font-size:.94rem;line-height:1.35;font-weight:500;min-height:44px;color:var(--tianqing);white-space:nowrap}
 .cv svg{transition:transform .22s}
 .cv:hover svg{transform:translate(2px,-2px)}
 .solid .cv,.menu .cv{color:var(--deep-blue)}
-@media(min-width:761px) and (max-width:1040px){
+@media(min-width:761px) and (max-width:1190px){
   .header-in{grid-template-columns:auto minmax(0,1fr) auto}
   nav{justify-self:center;gap:clamp(16px,2.5vw,26px)}
   .header-in .network{padding:10px 14px;gap:7px}
@@ -91,13 +96,6 @@ nav a[aria-current]:after,.line-link:after{transform:scaleX(1)}
 .studio img{object-position:50% 22%}
 .profile-text{max-width:650px;min-width:0}
 .profile-heading{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:4px 12px}
-.profile-languages:not([hidden]){display:flex;align-items:center;font-size:.875rem;color:var(--sub)}
-.profile-languages:before{content:"";order:1;height:.95em;width:1px;background:var(--rule);margin:0 .4em}
-.profile-languages button{min-height:44px;min-width:44px;padding:0 .4em}
-.profile-languages button:last-child{order:2}
-.profile-languages button:hover,.profile-languages button[aria-pressed="true"]{color:var(--bronze)}
-.profile-languages button[aria-pressed="true"]{text-decoration:underline;text-underline-offset:.43em;text-decoration-thickness:1px}
-.profile-languages button:focus-visible{outline-offset:1px}
 .opening{display:block;color:var(--ink);font:400 clamp(2.35rem,3.7vw,4.1rem)/1.1 var(--serif);letter-spacing:-.039em;margin:18px 0 28px;text-wrap:balance}
 .opening em{color:var(--bronze)}
 .profile-copy p,.life-copy>p:not(.subtitle),.role-copy p,.campuses p{font-size:clamp(1rem,1.2vw,1.1875rem);color:var(--sub);line-height:1.65;text-wrap:pretty}
@@ -128,7 +126,7 @@ details[open] summary:before{transform:rotate(0)}
 .when,.meta,.subtitle,.role-copy span{color:var(--sub);font-size:.9rem;line-height:1.5}
 .when{padding-top:.4em}
 .job,h3{font:400 clamp(1.75rem,2.35vw,2.7rem)/1.1 var(--serif);letter-spacing:-.036em}
-.job>span{display:block;margin-top:8px;font:400 1rem/1.5 "Helvetica Neue",Arial,sans-serif;letter-spacing:0;color:var(--sub)}
+.job>span:not(.employer){display:block;margin-top:8px;font:400 1rem/1.5 "Helvetica Neue",Arial,sans-serif;letter-spacing:0;color:var(--sub)}
 .role-copy{padding:0 28px 30px var(--col);margin-top:-12px}
 .role-copy span{display:block;margin-top:12px;color:var(--bronze)}
 .campuses{display:grid;grid-template-columns:1fr 1fr;gap:4.55%;margin-top:clamp(38px,4.5vw,77px)}
@@ -285,12 +283,12 @@ figcaption{font-size:.95rem;color:#eae3d7;text-align:center;line-height:1.45;pad
 }
 @media(max-width:760px){
   :root{--edge:6.25vw;--head:72px}
-  .header-in{display:flex;gap:20px;justify-content:space-between}
+  .header-in{display:flex;gap:clamp(10px,3vw,20px);justify-content:space-between}
   header.solid .header-in{height:65px}
   .mark{font-size:2.25rem}
   .paca .album{font-size:.75rem;right:8px;bottom:8px;padding:6px 10px}
   .beyond-page main{padding-top:65px}
-  .header-links{margin-left:auto;gap:clamp(14px,5vw,25px)}
+  .header-links{margin-left:auto;gap:clamp(10px,3vw,22px)}
   .cv{font-size:.875rem}
   .header-in .network{font-size:.875rem;gap:8px;padding:10px 0;border:0}
   .mobile-menu{display:flex;flex-direction:column;gap:6px;align-items:center;justify-content:center;width:44px;height:44px;margin-right:-9px}
@@ -335,7 +333,7 @@ figcaption{font-size:.95rem;color:#eae3d7;text-align:center;line-height:1.45;pad
   summary{grid-template-columns:1fr 24px;gap:10px;padding:22px 0}
   .when,.job{grid-column:1;padding:0}
   .job{font-size:1.78rem}
-  .job>span{margin-top:6px;font-size:.97rem}
+  .job>span:not(.employer){margin-top:6px;font-size:.97rem}
   .role-copy{margin-top:-5px;padding-bottom:24px}
   summary:before,summary:after{top:32px}
   .campuses{gap:42px;margin-top:32px}
@@ -413,4 +411,39 @@ figcaption{font-size:.95rem;color:#eae3d7;text-align:center;line-height:1.45;pad
   .han{font-size:1rem}
   .intro{font-size:1rem;line-height:1.4}
   .cover-foot{bottom:16px}
+}
+
+/* Keep the language button within reach even when the main menu is closed. */
+@media(max-width:760px){
+  #language-switch:not([hidden]){font-size:.839rem;gap:5px;min-width:84px;min-height:39px;padding:0 8px}
+}
+@media(max-width:450px),(min-width:761px) and (max-width:880px){
+  .header-in .network-name{display:none}
+  .header-in .network{width:36px;height:42px;padding:0;border:0}
+  .header-in .in{height:19px;width:19px;font-size:16px}
+}
+@media(max-width:360px){
+  .header-in{gap:7px}
+  .mark{width:41px}
+  .header-links{gap:8px}
+}
+
+.name-zh,html:lang(zh) .name-en{display:none}
+html:lang(zh){--song:"Songti SC","STSong","Noto Serif CJK SC","SimSun",serif}
+html:lang(zh) .name-zh{display:block;font:400 .82em/1.2 var(--song);letter-spacing:.03em}
+.name-zh span{display:flex;align-items:center;gap:.5em;font:italic .47em/1.4 var(--serif);color:var(--gold);letter-spacing:-.02em}
+.name-zh span:before{content:"";height:1px;width:1.1em;background:currentColor;opacity:.7}
+html:lang(zh) .intro{max-width:19em;line-height:1.72;text-wrap:balance}
+html:lang(zh) :is(.eyebrow,.scroll,.subtitle){letter-spacing:.08em}
+html:lang(zh) :is(.heading,.heading em,h3,h4,h3 em,.employer,.credit,.life blockquote){font-family:var(--song);letter-spacing:.015em;line-height:1.3}
+html:lang(zh) :is(em,.credit,.credit i,.life blockquote){font-style:normal}
+html:lang(zh) :is(.life-copy>p:not(.subtitle),.role-copy p,.life blockquote,.campuses p){line-height:1.85;line-break:strict}
+html:lang(zh) :is(.heading,.work-in .heading){font-size:clamp(2.65rem,5vw,5.75rem)}
+html:lang(zh) .life-copy h3:is(#hrm-title,#paca-title){font-family:var(--serif)}
+html:lang(zh) .credit span{font-size:inherit}
+html:lang(zh) .design .life-copy h3{font-size:clamp(2.5rem,5vw,5.3rem)}
+html:lang(zh) .life-copy h4{font-size:clamp(1.7rem,2.4vw,2.8rem)}
+@media(max-width:760px){
+  html:lang(zh) .name-zh{font-size:.78em}
+  html:lang(zh) .name-zh span{font-size:.51em}
 }
